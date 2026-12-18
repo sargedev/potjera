@@ -1,0 +1,28 @@
+4 views:
+ - igraci (pokazuje imena igaca jos u igri i ukupan iznos)
+ - minuta (pokazuje zaradeni iznos u minuti i vrijeme)
+ - ploca (pokazuje plocu, pitanje i odgovore)
+ - zavrsna (pokazuje korake i vrijeme)
+
+admin zapocinje minutu
+za svaki tocan odgovor admin pritisce gumb koji dodaje iznos natjecatelju
+
+admin prebacuje na ploca view
+zaradeni iznos se preacuje na plocu
+lovac nudi nizu i visu ponudu
+admin upisuje te vrijednosti i one se pojavljuju na ploci
+
+dva mobitela spojena na server kao ploca klijenti (jedna natjecatelj i jedna lovac) i imaju opcije a b c
+za svakog natjecatelja uzima se priredeni set pitanja za plocu
+admin stisce gumb koji pokazuje pitanje i opcije dok voditelj cita
+opcije na mobitelima postanu moguce za stisnuti
+kada natjcatelj ili lovac odabere odgovor pokrece se timer od 5 sekundi unutar kojih druga osoba mora dati odgovor
+admin pritisce gumb koji prikazuje natjecateljev odgovor
+admin pritisce gumb koji prikazuje tocan odgovor
+admin pritisce gumb koji prikazuje lovcev odgovor
+updatea se ploca
+to se ponavlja dok igra na ploci nije gotova
+
+nakon ploce vraca se na view igraca:
+ - ako je igrac pobjedio na ploci iznos se zbraja u ukupni
+ - ako je ispao iznos ostaje isti i igracevo ime nestaje
